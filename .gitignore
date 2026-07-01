@@ -1,0 +1,12 @@
+*.exe
+*.msi
+*.dll
+*.cab
+*.iso
+*.dmg
+*.apk
+*.deb
+*.rpm
+*.rar
+*.7z
+doc/SW-EK-LM4F232-9107.exe

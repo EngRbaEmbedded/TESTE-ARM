@@ -1,0 +1,4 @@
+Dependencies for Project 'teste', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x4F58D078)(--cpu ARM7TDMI --bi --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\Inc -I C:\Keil\ARM\CMSIS\Include -I C:\Keil\ARM\Inc\TI --list "Startup.lst" --xref -o "Startup.o" --depend "Startup.d")
+F (.\teste.c)(0x50538290)(-c --cpu ARM7TDMI -D__EVAL --bi -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\Inc -I C:\Keil\ARM\CMSIS\Include -I C:\Keil\ARM\Inc\TI -o "teste.o" --omf_browse "teste.crf" --depend "teste.d")
+I (C:\Keil\ARM\Inc\TI\tms470r1.h)(0x4F58D22C)
